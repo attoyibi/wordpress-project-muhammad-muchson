@@ -1,0 +1,138 @@
+/* Styling Detail Event Umum */
+.event-detail-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.event-detail-container img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.event-detail-container h1 {
+    font-size: 2.5em;
+    color: #333333;
+    border-bottom: 3px solid #ff6600; /* Warna aksen */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.event-detail-container h2 {
+    font-size: 1.6em;
+    color: #555555;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.event-detail-container ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.event-detail-container ul li {
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border-left: 5px solid #ff9900;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+.event-detail-container p {
+    line-height: 1.7;
+    color: #444;
+}
+
+/* Styling Hitung Mundur (Timer) */
+#countdown {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+    margin: 20px 0;
+}
+
+.countdown-timer-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    gap: 10px; 
+    flex-wrap: wrap; 
+}
+
+.countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 60px; 
+}
+
+.countdown-value {
+    font-size: 3em; 
+    font-weight: bold;
+    color: #ff6600; 
+    line-height: 1; 
+    margin-bottom: 5px;
+}
+
+.countdown-label {
+    font-size: 0.9em;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.countdown-separator {
+    font-size: 3em;
+    color: #333333;
+    font-weight: 300;
+    margin: 0 5px;
+    align-self: flex-start;
+    margin-top: -5px; 
+}
+
+/* RESPONSIVE CSS */
+@media (max-width: 768px) {
+    .event-detail-container {
+        margin: 20px;
+        padding: 15px;
+    }
+    .countdown-timer-wrapper {
+        gap: 5px;
+    }
+    .countdown-item {
+        min-width: 50px;
+    }
+    .countdown-value {
+        font-size: 2.5em; 
+    }
+    .countdown-separator {
+        font-size: 2.5em;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .countdown-timer-wrapper {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .countdown-item {
+        min-width: 45px;
+        margin: 5px 0;
+    }
+    .countdown-value {
+        font-size: 2em;
+    }
+    .countdown-separator {
+        display: none; 
+    }
+}
