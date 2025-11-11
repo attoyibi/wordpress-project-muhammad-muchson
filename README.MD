@@ -37,6 +37,17 @@ Custom WordPress theme berdasarkan Twenty Twenty-Five dengan fitur manajemen eve
 
 ---
 
+## Screenshots
+✅ **Landing Page**
+![alt text](wp_landingpage.PNG)
+✅ **Events**
+![alt text](wp_events.PNG)
+✅ **Event Detail**
+![alt text](wp_event_detail.PNG)
+
+---
+
+
 ## 📦 Prasyarat Sistem
 
 ### Minimum Requirements
